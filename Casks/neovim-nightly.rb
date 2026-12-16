@@ -1,14 +1,14 @@
 cask "neovim-nightly" do
-  version "nightly-f6ee388daee1c62c023de6107b1886764b5942e4"
+  version "nightly-43e4047e8dc1fb314984f5f01058c567dc5660ad"
 
   on_arm do
-    sha256 "de40249b9ce9160522749ea6b46f5beb342dc3f9996e48e047be76cf89d65466"
+    sha256 "a61738da2543f37802f9d31b722b9360cd8e3d6257814f2fa6268b15542bb458"
     url "https://github.com/neovim/neovim/releases/download/nightly/nvim-macos-arm64.tar.gz",
         verified: "github.com/neovim"
     binary "nvim-macos-arm64/bin/nvim"
   end
   on_intel do
-    sha256 "5779cc645dc8bdf77579bacd01156186fcab3af957886622e5f99a900aeefd24"
+    sha256 "2fdc568650203392645232cfcec9c3aaa6abca1d698e826de2b70784750f1417"
     url "https://github.com/neovim/neovim/releases/download/nightly/nvim-macos-x86_64.tar.gz",
         verified: "github.com/neovim"
     binary "nvim-macos-x86_64/bin/nvim"
